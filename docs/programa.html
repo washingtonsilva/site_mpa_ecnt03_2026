@@ -199,10 +199,10 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="objetivos-específicos">Objetivos Específicos</h2>
 <p>Ao final da disciplina, espera-se que o mestrando seja capaz de:</p>
 <ol type="1">
-<li><p>Compreender a estrutura dos dados em painel e o papel da heterogeneidade individual não observada.</p></li>
-<li><p>Estimar e interpretar modelos de efeitos fixos (pela transformação <em>within</em>) e de efeitos aleatórios (por FGLS, mediante <em>quasi-demeaning</em>), reconhecendo suas hipóteses e limitações.</p></li>
-<li><p>Realizar inferência em modelos de painel, empregando erros-padrão robustos a agrupamentos e reconhecendo a importância da dependência entre observações para a inferência.</p></li>
-<li><p>Compreender os fundamentos do método GMM e aplicá-lo em modelos dinâmicos em painel por GMM em diferenças e GMM em sistema, avaliando os principais diagnósticos da estimação.</p></li>
+<li><p>Compreender a estrutura dos dados em painel.</p></li>
+<li><p>Estimar e interpretar modelos de efeitos fixos (<em>one-way</em> e <em>two-way</em>) e efeitos aleatórios, reconhecendo suas hipóteses e limitações.</p></li>
+<li><p>Realizar inferência em modelos de painel, reconhecendo a importância da dependência entre observações e empregando erros-padrão robustos a diversas violações das hipóteses usuais sobre os erros em modelos para dados em painel.</p></li>
+<li><p>Compreender os fundamentos e estimar modelos dinâmicos em painel usando GMM em diferenças e GMM em sistema, avaliando as validade das hipóteses de cada métodos e os principais diagnósticos da estimação.</p></li>
 <li><p>Compreender Diferenças em Diferenças como estratégia de identificação causal com dados em painel e avaliar criticamente as hipóteses necessárias à interpretação dos resultados.</p></li>
 <li><p>Implementar e interpretar os principais procedimentos da disciplina em R.</p></li>
 </ol>
@@ -211,9 +211,9 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="avaliação">Avaliação</h2>
 <p>Trata-se de um planejamento e pode ser alterado conforme o andamento da disciplina.</p>
 <ol type="1">
-<li><p><strong>Avaliação 1 (33 pontos)</strong> — quatro ou cinco atividades práticas distribuídas ao longo das aulas regulares.</p></li>
-<li><p><strong>Avaliação 2 (33 pontos)</strong> — seminário individual sobre uma extensão de econometria de dados em painel.</p></li>
-<li><p><strong>Avaliação 3 (34 pontos)</strong> — exame final teórico-prático em R.</p></li>
+<li><p><strong>Avaliação 1 (33 pontos)</strong> — seis atividades práticas realizadas durante as seis primeiras aulas.</p></li>
+<li><p><strong>Avaliação 2 (33 pontos)</strong> — seminário individual</p></li>
+<li><p><strong>Avaliação 3 (34 pontos)</strong> — exame final teórico-prático.</p></li>
 </ol>
 <p><strong>Critério de aprovação:</strong> nota final igual ou superior a 60 pontos.</p>
 </section>
@@ -237,9 +237,9 @@ ul.task-list li input[type="checkbox"] {
 <ol type="1">
 <li><p>Dados em painel e o modelo de efeitos fixos</p></li>
 <li><p>O modelo de efeitos aleatórios e comparação EF–EA</p></li>
-<li><p>Inferência em dados em painel</p></li>
+<li><p>Inferência em modelos para dados em painel</p></li>
 <li><p>Modelos dinâmicos para dados em painel</p></li>
-<li><p>Diferenças em Diferenças</p></li>
+<li><p>Diferenças em Diferenças com dados em painel</p></li>
 </ol>
 </section>
 <section id="recursos-didáticos" class="level2">
@@ -248,8 +248,7 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li>bibliografia recomendada;</li>
 <li>slides e notas de aula;</li>
-<li>bases de dados para aplicações;</li>
-<li>linguagem R e ambiente RStudio.</li>
+<li>bases de dados para aplicações.</li>
 </ul>
 </section>
 <section id="metodologia-de-ensino" class="level2">
@@ -260,11 +259,6 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="plano-de-aula">Plano de Aula</h2>
 <p>Trata-se apenas de um plano, portanto, pode ser alterado.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 6%">
-<col style="width: 11%">
-<col style="width: 82%">
-</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: right;">Aula</th>
@@ -291,7 +285,7 @@ ul.task-list li input[type="checkbox"] {
 <tr class="even">
 <td style="text-align: right;">4</td>
 <td style="text-align: center;">09/11</td>
-<td>Modelos dinâmicos para dados em painel I (Introducão ao GMM)</td>
+<td>Modelos dinâmicos para dados em painel I</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">5</td>

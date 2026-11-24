@@ -24,7 +24,7 @@
     "href": "programa.html#objetivos-específicos",
     "title": "Programa da Disciplina",
     "section": "Objetivos Específicos",
-    "text": "Objetivos Específicos\nAo final da disciplina, espera-se que o mestrando seja capaz de:\n\nCompreender a estrutura dos dados em painel e o papel da heterogeneidade individual não observada.\nEstimar e interpretar modelos de efeitos fixos (pela transformação within) e de efeitos aleatórios (por FGLS, mediante quasi-demeaning), reconhecendo suas hipóteses e limitações.\nRealizar inferência em modelos de painel, empregando erros-padrão robustos a agrupamentos e reconhecendo a importância da dependência entre observações para a inferência.\nCompreender os fundamentos do método GMM e aplicá-lo em modelos dinâmicos em painel por GMM em diferenças e GMM em sistema, avaliando os principais diagnósticos da estimação.\nCompreender Diferenças em Diferenças como estratégia de identificação causal com dados em painel e avaliar criticamente as hipóteses necessárias à interpretação dos resultados.\nImplementar e interpretar os principais procedimentos da disciplina em R.",
+    "text": "Objetivos Específicos\nAo final da disciplina, espera-se que o mestrando seja capaz de:\n\nCompreender a estrutura dos dados em painel.\nEstimar e interpretar modelos de efeitos fixos (one-way e two-way) e efeitos aleatórios, reconhecendo suas hipóteses e limitações.\nRealizar inferência em modelos de painel, reconhecendo a importância da dependência entre observações e empregando erros-padrão robustos a diversas violações das hipóteses usuais sobre os erros em modelos para dados em painel.\nCompreender os fundamentos e estimar modelos dinâmicos em painel usando GMM em diferenças e GMM em sistema, avaliando as validade das hipóteses de cada métodos e os principais diagnósticos da estimação.\nCompreender Diferenças em Diferenças como estratégia de identificação causal com dados em painel e avaliar criticamente as hipóteses necessárias à interpretação dos resultados.\nImplementar e interpretar os principais procedimentos da disciplina em R.",
     "crumbs": [
       "Programa da Disciplina"
     ]
@@ -34,7 +34,7 @@
     "href": "programa.html#avaliação",
     "title": "Programa da Disciplina",
     "section": "Avaliação",
-    "text": "Avaliação\nTrata-se de um planejamento e pode ser alterado conforme o andamento da disciplina.\n\nAvaliação 1 (33 pontos) — quatro ou cinco atividades práticas distribuídas ao longo das aulas regulares.\nAvaliação 2 (33 pontos) — seminário individual sobre uma extensão de econometria de dados em painel.\nAvaliação 3 (34 pontos) — exame final teórico-prático em R.\n\nCritério de aprovação: nota final igual ou superior a 60 pontos.",
+    "text": "Avaliação\nTrata-se de um planejamento e pode ser alterado conforme o andamento da disciplina.\n\nAvaliação 1 (33 pontos) — seis atividades práticas realizadas durante as seis primeiras aulas.\nAvaliação 2 (33 pontos) — seminário individual\nAvaliação 3 (34 pontos) — exame final teórico-prático.\n\nCritério de aprovação: nota final igual ou superior a 60 pontos.",
     "crumbs": [
       "Programa da Disciplina"
     ]
@@ -74,7 +74,7 @@
     "href": "programa.html#conteúdo-programático",
     "title": "Programa da Disciplina",
     "section": "Conteúdo Programático",
-    "text": "Conteúdo Programático\n\nDados em painel e o modelo de efeitos fixos\nO modelo de efeitos aleatórios e comparação EF–EA\nInferência em dados em painel\nModelos dinâmicos para dados em painel\nDiferenças em Diferenças",
+    "text": "Conteúdo Programático\n\nDados em painel e o modelo de efeitos fixos\nO modelo de efeitos aleatórios e comparação EF–EA\nInferência em modelos para dados em painel\nModelos dinâmicos para dados em painel\nDiferenças em Diferenças com dados em painel",
     "crumbs": [
       "Programa da Disciplina"
     ]
@@ -84,7 +84,7 @@
     "href": "programa.html#recursos-didáticos",
     "title": "Programa da Disciplina",
     "section": "Recursos Didáticos",
-    "text": "Recursos Didáticos\nOs recursos didáticos utilizados na disciplina incluem:\n\nbibliografia recomendada;\nslides e notas de aula;\nbases de dados para aplicações;\nlinguagem R e ambiente RStudio.",
+    "text": "Recursos Didáticos\nOs recursos didáticos utilizados na disciplina incluem:\n\nbibliografia recomendada;\nslides e notas de aula;\nbases de dados para aplicações.",
     "crumbs": [
       "Programa da Disciplina"
     ]
@@ -104,7 +104,7 @@
     "href": "programa.html#plano-de-aula",
     "title": "Programa da Disciplina",
     "section": "Plano de Aula",
-    "text": "Plano de Aula\nTrata-se apenas de um plano, portanto, pode ser alterado.\n\n\n\n\n\n\n\n\nAula\nData\nTópico\n\n\n\n\n1\n05/10\nDados em painel e o modelo de efeitos fixos\n\n\n2\n19/10\nO modelo de efeitos aleatórios e comparação EF–EA\n\n\n3\n26/10\nInferência em modelos para dados em painel\n\n\n4\n09/11\nModelos dinâmicos para dados em painel I (Introducão ao GMM)\n\n\n5\n16/11\nModelos dinâmicos para dados em painel II\n\n\n6\n23/11\nDiferenças em Diferenças\n\n\n7\n30/11\nAvaliação 2 — seminários individuais\n\n\n8\n07/12\nAvaliação 3 — exame final teórico-prático em R",
+    "text": "Plano de Aula\nTrata-se apenas de um plano, portanto, pode ser alterado.\n\n\n\nAula\nData\nTópico\n\n\n\n\n1\n05/10\nDados em painel e o modelo de efeitos fixos\n\n\n2\n19/10\nO modelo de efeitos aleatórios e comparação EF–EA\n\n\n3\n26/10\nInferência em modelos para dados em painel\n\n\n4\n09/11\nModelos dinâmicos para dados em painel I\n\n\n5\n16/11\nModelos dinâmicos para dados em painel II\n\n\n6\n23/11\nDiferenças em Diferenças\n\n\n7\n30/11\nAvaliação 2 — seminários individuais\n\n\n8\n07/12\nAvaliação 3 — exame final teórico-prático em R",
     "crumbs": [
       "Programa da Disciplina"
     ]
