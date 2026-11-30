@@ -99,3 +99,14 @@ Os slides abrem em uma nova aba do navegador.
   - [RAC.dta](dados/RAC.dta)
 
 
+
+
+
+# Aula 7 (30/11/26)
+
+- **Materiais:**
+
+  - [Avaliação 1: situação atualizada](slides/07-aula.html){target="_blank"}
+  - **Avaliação 2**: seminários individuais
+
+
