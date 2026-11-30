@@ -37,6 +37,22 @@ Trata-se de um planejamento e pode ser alterado conforme o andamento da discipli
 
 1. **Avaliação 1 (33 pontos)** — seis atividades práticas realizadas durante as seis primeiras aulas.
 
+::: {.callout-note icon=false}
+## Avaliação 1 — Distribuição dos pontos
+
+| Atividade | Conteúdo | Pontuação |
+|:---|:---|---:|
+| Atividade 1 | Efeitos fixos | 6 pontos |
+| Atividade 2 | Efeitos aleatórios | 6 pontos |
+| Atividade 3 | Inferência em dados em painel | 8 pontos |
+| Atividade 4 | Estudo guiado de GMM | 1 ponto |
+| Atividade 5 | Modelos dinâmicos em painel | 6 pontos |
+| Atividade 6 | Diferenças em Diferenças (DiD) | 6 pontos |
+| **Total** | | **33 pontos** |
+
+**Observação:** A Atividade 4 corresponde a um estudo guiado, sem exercícios. Sua pontuação está vinculada à disponibilização do material no repositório GitHub.
+:::
+
 2. **Avaliação 2 (33 pontos)** — seminário individual 
 
 3. **Avaliação 3 (34 pontos)** — exame final teórico-prático.
